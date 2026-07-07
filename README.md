@@ -1,6 +1,6 @@
 # plato-crlm-risk-prediction
 
-## Individualized Recurrence Prediction After Colorectal Cancer Liver Metastasis Resection
+## Individualised and Time-Dependent Prediction of Recurrence After Colorectal Cancer Liver Metastasis Resection
 
 This repository contains source code for the evaluation of clinical risk scores predicting recurrence after colorectal cancer liver metastasis resection.
 
@@ -18,7 +18,7 @@ The folder /source_code/ contains the code for clinical risk score evalaluation 
 
 #
 
-# PLATO - Personalized Liver metastases risk AssessmenT in Oncology
+# PLATO - Personalised Liver metastases risk AssessmenT in Oncology
 
 
 PLATO estimates relapse risk after colorectal cancer liver metastasis using published risk scores.
