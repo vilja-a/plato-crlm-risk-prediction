@@ -21,14 +21,24 @@ The folder /source_code/ contains the code for clinical risk score evalaluation 
 # PLATO - Personalised Liver metastases risk AssessmenT in Oncology
 
 
-PLATO estimates relapse risk after colorectal cancer liver metastasis using published risk scores.
+PLATO estimates relapse risk after colorectal cancer liver metastasis resection using published risk scores.
 
 The web calculator **PLATO** is available at www.plato-calc.org
 
+## Publication
+
+The development and validation of PLATO are described in:
+
+> Viljamaa A, Baumgartner R, Strandberg R, et al. Individualised and Time-Dependent
+> Prediction of Recurrence After Colorectal Cancer Liver Metastases Resection.
+> *medRxiv* 2026. Preprint. https://doi.org/10.64898/2026.11.04.26367191
+
+If you use PLATO or this code, please cite the publication above.
+
+## Repository contents
+
   1. The code of the Shiny app at /plato_app/app.R ; the app can be run locally using RStudio.
   2. The data and images needed for running the app are located in the folder /plato_app/.
-
-#
 
 **Evaluated risk scores:**
 - Fong score, Fong et al. 1999: https://doi.org/10.1097/00000658-199909000-00004
