@@ -4,8 +4,7 @@
 
 This repository contains source code for the evaluation of clinical risk scores predicting recurrence after colorectal cancer liver metastasis resection.
 
-
-The folder /source_code/ contains the code for clinical risk score evalaluation and description of data
+The folder /source_code/ contains the code for clinical risk score evaluation and description of data
 
 1. Set-up and read-in the data
 2. Data description: summary table, survival descriptions, cumulative incidence plots, competing risks
@@ -20,10 +19,11 @@ The folder /source_code/ contains the code for clinical risk score evalaluation 
 
 # PLATO - Personalised Liver metastases risk AssessmenT in Oncology
 
+The web calculator **PLATO** is available at www.plato-calc.org and https://plato-crlm-risk-prediction.serve.scilifelab.se/app/plato-crlm-risk-prediction
 
-PLATO estimates relapse risk after colorectal cancer liver metastasis resection using published risk scores.
+PLATO (Personalised Liver metastases risk AssessmenT in Oncology) is an online research tool for investigating and comparing published prognostic scores after resection of colorectal cancer liver metastases (CRLM). It maps risk categories from seven published scores to recurrence probabilities at 1, 2 and 3 years, derived from previously developed and externally validated logistic regression models.
 
-The web calculator **PLATO** is available at www.plato-calc.org
+**Research use only.** PLATO is intended exclusively for scientific research and methodological evaluation. It is not a medical device, is not CE-marked, and is not intended for diagnosis, prognosis, patient counselling or treatment decisions in individual patients. No patient data are stored or transmitted. Anyone who adapts the open-source code for clinical use is responsible for meeting applicable regulatory requirements.
 
 ## Publication
 
